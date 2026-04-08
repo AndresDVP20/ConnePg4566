@@ -73,9 +73,4 @@ public class conexion {
           }catch (SQLException e){
                   System.out.println("OTRO ERROR joda"+e);
                   }
-      }
-}
-      
-      
-
-
+      }}
